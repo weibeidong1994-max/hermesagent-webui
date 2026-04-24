@@ -1,5 +1,7 @@
 # Hermes Agent WebUI
 
+**GitHub**: https://github.com/weibeidong1994-max/hermesagent-webui
+
 ## 解决了什么问题
 
 **问题**：Hermes Agent 是一个强大的 CLI 工具，但缺乏可视化管理界面，导致：
